@@ -5,105 +5,66 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TV Remote Control - Privacy Policy</title>
     <style>
-        body { 
-            font-family: Arial, sans-serif; 
-            line-height: 1.6; 
-            margin: 20px; 
-            background-color: #f9f9f9; 
-            color: #000000; 
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 32px auto; max-width: 760px; padding: 0 20px; overflow-wrap: anywhere;
+            background-color: #f9f9f9;
+            color: #000000;
         }
         h1 { font-size: 28px; margin-bottom: 20px; }
         h2 { font-size: 22px; margin-top: 30px; margin-bottom: 10px; }
         p, ul, li { max-width: 800px; margin-bottom: 15px; }
         ul { padding-left: 20px; }
-        a { color: #000000; text-decoration: underline; }
+        a { color: #124990; text-decoration: underline; }
         strong { font-weight: bold; }
     </style>
 </head>
 <body>
+    <header><strong>TV Remote Control – TVRe</strong></header>
+    <main>
     <h1>Privacy Policy</h1>
-    <p><strong>Last Updated:</strong> April 15, 2026</p>
+    <p><strong>Last Updated:</strong> <time datetime="2026-12-20">December 20, 2026</time></p>
 
-    <h2>1. Information Collection</h2>
-    <p>
-        TV Remote Control is designed with a privacy-first approach.
-        <strong>The app does not collect personal information such as your name, email address, phone number, or precise location.</strong>
-        No manual account registration is required.
-    </p>
-    <p>
-        The app generates a <strong>random, anonymous user identifier (User ID)</strong> to support basic functionality such as subscription status and app usage continuity.
-        This identifier cannot be used to personally identify you.
-    </p>
+    <p>TVRe lets you control a compatible TV without creating an account. Your phone sends commands to your TV over the local network. TVRe also sends usage events, diagnostic reports and subscription records to online services.</p>
 
-    <h2>2. Data Usage</h2>
-    <p>
-        TV Remote Control uses <strong>Local Network access</strong> solely to discover and communicate with compatible TVs and devices on your same Wi-Fi network.
-        <strong>This local network communication happens only on your device and local network.</strong>
-    </p>
-    <p>
-        The app does not collect or process remote commands, connected device details, or other usage content on external servers.
-        <strong>All remote control activity and device connection data are handled locally on the user’s device.</strong>
-    </p>
+    <h2>How records link to you</h2>
+    <p>TVRe generates a random User ID and saves it in the Apple Keychain. It can persist after you reinstall the app. We use this ID across Supabase, Firebase and RevenueCat. The data below can be linked to you through a user, device or installation identifier, even if you never provide your name.</p>
+    <p>We do not use this data to track you across other companies’ apps or websites for advertising or ad measurement, or share it with data brokers.</p>
 
-    <h2>3. Data Storage and Retention</h2>
-    <p>
-        Minimal technical data, such as an anonymous User ID and subscription-related status, may be stored securely.
-    </p>
-    <p>
-        Backend services are provided via <strong>Supabase</strong>, which may store anonymous identifiers and limited subscription-related metadata.
-    </p>
-    <p>
-        Other app data and device interaction data remain on the user’s device.
-    </p>
-
-    <h2>4. Third-Party Services</h2>
-    <p>
-        TV Remote Control uses the following third-party services strictly for core functionality:
-    </p>
+    <h2>Data used for app functionality and analytics</h2>
     <ul>
-        <li><strong>Supabase</strong> – backend infrastructure for storing anonymous user identifiers</li>
-        <li><strong>RevenueCat</strong> – subscription and purchase management</li>
-        <li><strong>Apple In-App Purchases</strong> – payment processing</li>
+        <li><strong>User ID and Device ID.</strong> User, device and app installation identifiers help us recognize an installation, manage access, measure usage and investigate problems.</li>
+        <li><strong>Purchase History.</strong> We use product identifiers, transactions, renewal and expiration details, and subscription status to enable and restore Premium and understand subscription activity. Apple processes payments. TVRe does not receive your card details.</li>
+        <li><strong>Product Interaction.</strong> We record events such as app launches, screens viewed, TV connection attempts, TV brands and remote button types. These help us understand how people use TVRe and identify controls that fail.</li>
+        <li><strong>Crash Data.</strong> Crash reports and stack traces help us find, measure and fix crashes.</li>
+        <li><strong>Other Diagnostic Data.</strong> Connection and command errors can include the attempted command, TV brand and model, device type, app and operating system versions, timestamps and error details. We use these records to troubleshoot and measure reliability.</li>
     </ul>
-    <p>
-        <strong>No data is shared with third parties for advertising, tracking, analytics, or profiling.</strong>
-    </p>
 
-    <h2>5. Payments and Subscription Data</h2>
-    <p>
-        All purchases are handled securely through <strong>Apple In-App Purchases</strong> and managed via <strong>RevenueCat</strong>.
-        <strong>The app does not collect or store any payment information.</strong>
-    </p>
+    <h2>Data used for analytics</h2>
+    <p><strong>Coarse Location.</strong> We use approximate geographic information to understand usage by region. Services may estimate a country or region from an IP address. TVRe also records the region selected in your device settings, which may differ from your physical location. TVRe does not collect precise GPS coordinates.</p>
 
-    <h2>6. Data Security</h2>
-    <p>
-        Industry-standard security measures are used to protect minimal technical data.
-        Since the app does not collect personal content and most functionality operates locally on the device, privacy risks are minimized.
-    </p>
+    <h2>Data used for customer support</h2>
+    <p><strong>Customer Support.</strong> If you submit an in-app report, Supabase receives your User ID, the TV details and notes you provide, device type and app version. We use these reports to investigate and resolve issues. If you email us separately, we receive your email address and the contents of your message so we can reply.</p>
 
-    <h2>7. User Rights</h2>
-    <p>
-        Because TV Remote Control does not collect personal data, there is generally no personal data to access, modify, or delete.
-        If you have questions about subscription-related records associated with your anonymous User ID, you may contact us.
-    </p>
+    <h2>Who processes the data</h2>
+    <ul>
+        <li><strong>Supabase</strong> stores user and subscription records, connection and command errors, and support reports.</li>
+        <li><strong>Google Firebase Analytics</strong> processes identifiers, interactions, approximate location and purchase events. <strong>Firebase Crashlytics</strong> processes crashes, recorded errors and diagnostic context.</li>
+        <li><strong>Apple</strong> handles App Store purchases. <strong>RevenueCat</strong> processes identifiers, purchase history, subscription status and approximate country information for subscription management and reporting.</li>
+    </ul>
 
-    <h2>8. Children’s Privacy</h2>
-    <p>
-        TV Remote Control is not intended for children under the age of 13.
-        The app does not knowingly collect any data from children.
-    </p>
+    <h2>Retention and deletion</h2>
+    <p>How long records remain available depends on the service and its retention settings. Subscription records support purchase restoration and may be subject to legal retention requirements. Analytics and diagnostic records help us compare app versions and investigate recurring problems. Support records help us follow up on reports.</p>
+    <p>Deleting the app does not automatically erase server records, remove the Keychain identifier or cancel a subscription. To request access, correction or deletion, or to withdraw consent where applicable, email <a href="mailto:tugberktabak@yahoo.com">tugberktabak@yahoo.com</a>. Describe your request and include the User ID shown in TVRe Settings if available. We may need additional information to locate and verify your records. Some records may need to be retained where required by law.</p>
+    <p>You can revoke Local Network access in your device settings. This prevents TV discovery and control. It does not disable analytics or delete existing data.</p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>
-        This Privacy Policy may be updated from time to time.
-        Continued use of the App indicates acceptance of any updates.
-    </p>
+    <h2>Children’s privacy</h2>
+    <p>TVRe is not intended for children under 13. If you believe a child has provided personal information, please contact us so we can investigate and address it.</p>
 
-    <h2>10. Contact Information</h2>
-    <p>
-        If you have any questions regarding this Privacy Policy, please contact:
-        <br>
-        <a href="mailto:tugberktabak@yahoo.com"><strong>tugberktabak@yahoo.com</strong></a>
-    </p>
+    <h2>Policy updates</h2>
+    <p>We will post changes here and update the date at the top of this page.</p>
+    </main>
+    <footer><nav aria-label="Related pages"><a href="support">Support</a> · <a href="terms">Terms of Use</a></nav></footer>
 </body>
 </html>
