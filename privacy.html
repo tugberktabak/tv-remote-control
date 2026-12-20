@@ -47,6 +47,13 @@
     <h2>Data used for customer support</h2>
     <p><strong>Customer Support.</strong> If you submit an in-app report, Supabase receives your User ID, the TV details and notes you provide, device type and app version. We use these reports to investigate and resolve issues. If you email us separately, we receive your email address and the contents of your message so we can reply.</p>
 
+    <h2 id="assistant">Optional AI recommendations in TVRe 1.3</h2>
+    <p>In versions that include the assistant, you can ask Anthropic’s Claude for personalized movie and TV recommendations. You can use the remote without allowing this feature.</p>
+    <p><strong>What goes to Anthropic.</strong> With your permission, TVRe sends your request through Supabase to Anthropic. Each request can include your previous question, language, viewing preferences, last suggestion, up to 10 watched titles and up to 8 planned or previously suggested titles. This context helps the assistant answer follow-up questions and avoid repeats. TVRe does not forward your User ID, installation token or watchlist notes to Anthropic. Avoid including personal details in your messages.</p>
+    <p><strong>Credit checks.</strong> Supabase uses your User ID and an installation token to manage monthly credits. It stores a token digest and usage records. Checking your balance can happen before you grant permission and sends no chat content to Anthropic.</p>
+    <p><strong>History and retention.</strong> TVRe saves your chat on this device and removes entries older than one calendar month when it checks the history. The TVRe backend does not save a chat transcript. Under <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s standard API policy</a>, Anthropic generally deletes inputs and outputs within 30 days, subject to contractual, safety and legal exceptions.</p>
+    <p><strong>Your controls.</strong> Permission applies across chats until you turn off <strong>Anthropic</strong> in TVRe Settings. This stops future sharing until you grant permission again. Use the trash icon in the assistant to clear local history. Clearing history does not revoke permission or erase records already held by providers.</p>
+
     <h2>Who processes the data</h2>
     <ul>
         <li><strong>Supabase</strong> stores user and subscription records, connection and command errors, and support reports.</li>
